@@ -10,6 +10,8 @@ functional-assay integration.
 This is not a reproduction of the Nature Communications paper and does not
 claim to match the lab's internal mathematical model or imaging workflow.
 
+[Click here to view the Live Interactive Web App Demo]( https://singlemoleculereceptordimerapp-eyfoyvugtu43vxy8anot5m.streamlit.app/)
+
 ## Local Windows CMD test
 
 ```cmd
