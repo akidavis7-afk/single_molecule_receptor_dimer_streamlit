@@ -1,0 +1,7 @@
+min_quality: 0.80
+colocalization_threshold_um: 0.20
+pccf_close_um: 0.10
+pccf_far_inner_um: 0.40
+pccf_far_outer_um: 0.50
+analysis_area_um2: 100.0
+min_duration_s: 0.066
